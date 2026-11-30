@@ -1,0 +1,24 @@
+NEUAURA sample menu
+Breakfast & Tiffins
+Item	Sample price
+Idli	₹40
+Plain Dosa	₹50
+Masala Dosa	₹70
+Onion Dosa	₹70
+Mysore Dosa	₹80
+Vada	₹40
+
+Meals & Main Course
+Item	Sample price
+South Indian Meals	₹100
+Veg Biryani	₹120
+Curd Rice	₹60
+Tomato Rice	₹70
+
+Drinks
+Item	Sample price
+Water Bottle	₹20
+Tea	₹15
+Coffee	₹25
+
+Illustrative prices for the prototype, not actual restaurant prices.
