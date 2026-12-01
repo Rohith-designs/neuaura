@@ -741,7 +741,7 @@ const startFeedbackRecording = async () => {
         formData.append("audio", audioBlob, "feedback.webm");
         formData.append("language_code", feedbackLanguage);
 
-        const response = await fetch("http://localhost:5000/api/transcribe", {
+        const response = await fetch(`${import.meta.env.VITE_API_BASE_URL || "http://localhost:5000"}/api/transcribe`, {
           method: "POST",
           body: formData,
         });
@@ -765,7 +765,7 @@ const startFeedbackRecording = async () => {
           setFeedbackTranslation(transcript);
         } else {
           const translationResponse = await fetch(
-            "http://localhost:5000/api/translate",
+            `${import.meta.env.VITE_API_BASE_URL || "http://localhost:5000"}/api/translate`,
             {
               method: "POST",
               headers: {
